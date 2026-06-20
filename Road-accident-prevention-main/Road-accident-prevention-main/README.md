@@ -1,7 +1,8 @@
 This project successfully analyzed road traffic accident severity using both traditional machine learning techniques and large language models (LLMs), highlighting the potential of predictive modeling and explainable AI in improving road safety.
 
- Machine Learning Pipeline
-We applied a range of supervised ML algorithms including:
+Machine Learning Pipeline
+
+I applied a range of supervised ML algorithms including:
 Logistic Regression (Lasso & Ridge)
 Naïve Bayes
 K-Nearest Neighbors (KNN) with PCA + SMOTE
@@ -29,7 +30,7 @@ Predicts accident severity with GPT-3 using fine-tuned prompts.
 Explains accident risks in human-readable language using LLM-driven logic.
 Bridges the gap between ML predictions and real-world explainability.
 
-Technical Stack
+Technical Stack:
 Python (Pandas, scikit-learn, XGBoost)
 OpenAI GPT-3 (Fine-tuned using JSONL format)
 Data preprocessing: SMOTE, PCA
@@ -39,12 +40,10 @@ Ready-to-use files:
 convert_to_jsonl.py – prepares fine-tuning data
 predict_with_finetuned_gpt3.py – runs severity predictions via GPT
 
-Applications
+Applications:
 Government road safety dashboards
 AI co-pilot systems for transport agencies
-
 Insurance risk analysis
-
 Traffic pattern prediction & alert systems
 
 
